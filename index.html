@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="车干位置模拟，安卓模拟定位工具，免ROOT。地图选点、搜地名、路线模拟、摇杆、海拔模拟。" />
+<link rel="icon" href="data:," />
+<title>车干位置模拟 - 官网</title>
+<style>
+  :root{
+    --bg:#fff; --ink:#222; --gray:#666; --line:#ddd; --link:#06c; --th:#f5f5f5;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#141414; --ink:#ddd; --gray:#999; --line:#333; --link:#6ab0f5; --th:#1e1e1e; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.8;
+    font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+  a{color:var(--link)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px}
+
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+  header .name{font-weight:bold;font-size:17px;color:var(--ink);text-decoration:none;margin-right:auto}
+  header nav a{margin-left:14px;font-size:15px;text-decoration:none}
+  header nav a:hover{text-decoration:underline}
+  @media(max-width:640px){ header nav a{margin-left:0;margin-right:12px} header .name{width:100%} }
+
+  h1{font-size:28px;margin:28px 0 4px}
+  h2{font-size:20px;margin:38px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  h3{font-size:16px;margin:20px 0 4px}
+  p{margin:8px 0}
+  ul,ol{margin:8px 0;padding-left:24px}
+  li{margin:4px 0}
+  .gray{color:var(--gray)}
+  .small{font-size:14px}
+
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+  th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+  th{background:var(--th);font-weight:normal;width:7em;white-space:nowrap}
+
+  .addr{margin:14px 0}
+  a.dl{font-size:18px;font-weight:bold}
+  .hash{word-break:break-all;font-size:13px}
+  .addr .url{font-size:18px;font-weight:bold;word-break:break-all}
+  button{font:inherit;font-size:14px;padding:4px 14px;min-height:36px;cursor:pointer;
+    background:var(--bg);color:var(--ink);border:1px solid #aaa;border-radius:3px}
+  button:disabled{color:var(--gray);cursor:default}
+  #msg{font-size:14px;color:var(--gray);min-height:1.6em}
+
+  footer{border-top:1px solid var(--line);margin-top:48px;padding:18px 0 30px;
+    color:var(--gray);font-size:14px}
+  footer a{margin-right:14px}
+  :focus-visible{outline:2px solid var(--link);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="name" href="#top">车干位置模拟</a>
+    <nav>
+      <a href="#features">功能</a><a href="#guide">使用方法</a><a href="#download">下载</a><a href="#updates">更新日志</a><a href="#faq">常见问题</a><a href="#backup">防失联</a><a href="#forum">论坛</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+<h1>车干位置模拟</h1>
+<p class="gray">安卓模拟定位工具，免 ROOT。当前版本 v1.1.22，安装包约 32.0MB。</p>
+
+<p>在地图上选个位置，点「开始模拟」，手机的定位就变成那个地方。也可以直接搜地名，比如搜「王府井」或者搜英文名，国外的地方一样能选。</p>
+<p>软件是我一个人做的，免费，没有广告，也不用注册账号。</p>
+<p>下载已经开放，在下面「下载」那一节，点链接就能下 v1.1.22 的安装包。装过旧版的直接覆盖安装就行，不用先卸载。</p>
+
+<h2 id="backup">防失联</h2>
+<p>官网一共三个地址。主站和备用站内容完全一样，一个打不开就换另一个；中转站上放着主站和备用站的地址。建议三个都收藏，或者把这页截图存手机里，以后找软件、看更新从这里进。软件里也列了这三个地址。</p>
+
+<div class="addr">
+  <p>主站（wz，网站的拼音）：<br>
+  <a class="url" href="https://cheganwz.pages.dev/" target="_blank" rel="noopener">cheganwz.pages.dev</a>
+  <button type="button" data-copy="https://cheganwz.pages.dev/">复制</button></p>
+</div>
+<div class="addr">
+  <p>备用站（app，就是软件的意思）：<br>
+  <a class="url" href="https://cheganapp.pages.dev/" target="_blank" rel="noopener">cheganapp.pages.dev</a>
+  <button type="button" data-copy="https://cheganapp.pages.dev/">复制</button></p>
+</div>
+<div class="addr">
+  <p>防失联中转站（relay，中转的意思）：<br>
+  <a class="url" href="https://cheganrelay.pages.dev/" target="_blank" rel="noopener">cheganrelay.pages.dev</a>
+  <button type="button" data-copy="https://cheganrelay.pages.dev/">复制</button></p>
+</div>
+<p id="msg" role="status"></p>
+<p class="small gray">后面那个 .pages.dev 是免费托管的后缀，不用管，照着输就行。记住 chegan 后面是 wz、app、relay 三个里的一个，三个总有一个能打开。</p>
+
+<h2 id="features">功能</h2>
+<p>下面是现在这版（v1.1.22）有的功能。</p>
+<ul>
+  <li><b>地图选点</b>：街道、卫星、地形、深色四种底图。国内放大到村庄、街道不空白，国外城市也能选，冰岛、挪威这些都行。</li>
+  <li><b>搜地点</b>：中文、英文、拼音都能搜。城市乡镇、景点、机场车站、大学，或者直接输经纬度。没网的时候走离线地点库。</li>
+  <li><b>路线模拟</b>：沿着道路走，步行、骑行、驾车等十种移动方式，速度自己定，可以循环，也可以往返。</li>
+  <li><b>摇杆</b>：软件里有摇杆，也有悬浮摇杆。推小幅慢移，推大幅快移，松手慢慢回中。</li>
+  <li><b>海拔模拟</b>：单独一个页面。固定海拔、上升下降、按楼层算高度、路线海拔，都会写进模拟位置里。滑杆能拉到 9000 米，手输最高能填 100000 米。</li>
+  <li><b>历史和收藏</b>：去过的位置自动记下来，常用的收藏一下，下次打开直接开始。</li>
+  <li><b>离线地图</b>：提前把地图和地点数据下好，没网打开也不空白。包比较大，原因在常见问题里写了。</li>
+  <li><b>WiFi 记录、应用方案</b>：记下常用的 WiFi 环境；给不同应用存各自的位置方案，用的时候切一下。</li>
+  <li><b>状态检查</b>：权限、耗电、自启动一项一项查，哪项没放行，点一下直接跳到系统设置那一页。</li>
+  <li><b>位置工具</b>：位置检测（接了外网核对）、指南针带海拔、水平仪、对拓点、最近居住地、标点附近地面照片（标距离）、当地著名大案介绍、当地时间和时段。点地图标点，事件直接标在地图上，下面只列最近凶案、最近恶劣事件、最近居住地和照片，其他功能去左上角菜单里找。</li>
+  <li><b>事件地图</b>：全球事件地图直接嵌在软件里打开，犯罪、火灾、地震、风暴、停电这些事件都标在地图上。美国另外加了 Gofy 事件站；Citizen 网页地图已经关了，改成一键打开手机里的 Citizen 官方应用，没装会跳应用商店。</li>
+  <li><b>论坛</b>：能发帖、能分享位置和心得，大家一起交流。地址在下面「论坛」那一节。</li>
+  <li><b>多接口查询</b>：最近居住地、附近照片、事件、海拔、路线这些查询都接了多个外部接口一起查，哪个先回来用哪个，偏僻地方也尽量查得到。查询时会显示「查询中」，查完显示「查询完毕」。</li>
+  <li><b>GPS 位置、附近基站、附近 WiFi</b>：看各定位来源的最近位置、卫星数，附近的基站和 WiFi 列表，排查问题的时候用得上。</li>
+</ul>
+
+<h2 id="guide">使用方法</h2>
+<p>第一次要设置一次，之后打开选点就能用。</p>
+<ol>
+  <li>开开发者选项：设置 → 关于手机，连续点「版本号」7 次，点到它提示已开启开发者模式。</li>
+  <li>选模拟位置应用：设置 → 开发者选项 →「选择模拟位置信息应用」，选「车干位置模拟」。这一步不做，软件里怎么点都没用。</li>
+  <li>打开软件，搜地名或者在地图上点一下，点「开始模拟」。</li>
+  <li>耗电管理设成「无限制」，自启动和通知都允许。不然熄屏一会儿，系统把后台杀了，定位就没了。很多人卡在这一步。</li>
+</ol>
+
+<h2>几个做不到的，先说清</h2>
+<p>免 ROOT 能做的事就这么多。装之前看一下，免得装完发现不是你要的。</p>
+<ul>
+  <li><b>不能只给某一个应用改定位。</b>模拟位置是全系统生效的，开始模拟之后，所有读定位的应用看到的都是模拟位置。应用方案只是帮你存几套位置来回切，不是隔离。</li>
+  <li><b>WiFi 和基站只是记录。</b>免 ROOT 没法真的伪造 WiFi 和基站信息，软件里那页是记录常用环境用的，不会改变系统报出去的 WiFi 列表。</li>
+  <li><b>有些应用能看出来。</b>安卓会给模拟位置打标记，认真检测的应用能发现。碰到这种，换什么模拟软件都一样，这个软件不做反检测。</li>
+  <li><b>熄屏后靠系统放行。</b>模拟要靠后台一直注入，耗电管理、自启动、通知有一项没放行，熄屏一会儿就可能被杀掉。</li>
+</ul>
+<p>能接受这几条，再下载。接受不了就找别的软件，不用勉强。</p>
+
+<h2 id="download">下载</h2>
+<p><a class="dl" href="https://github.com/am114514am-dotcom/chegan-location/releases/download/v1.1.22/chegan-location-v1.1.22.apk">下载车干位置模拟.apk（v1.1.22，约 32.0MB）</a></p>
+<p class="small gray">安装包放在 GitHub 上，点上面链接就开始下。要是下载没反应，换个浏览器再试，或者从上面防失联的三个地址进官网重新下。</p>
+<table>
+  <tr><th>当前版本</th><td>v1.1.22（2026 年 12 月 21 日）</td></tr>
+  <tr><th>系统要求</th><td>安卓，免 ROOT</td></tr>
+  <tr><th>价格</th><td>免费。觉得好用，软件里有爱发电捐助入口，自愿的，不捐也一样用</td></tr>
+  <tr><th>安装包大小</th><td>约 32.0MB，里面带离线地图和地点数据</td></tr>
+  <tr><th>更新方式</th><td>新版直接覆盖安装，历史位置和收藏不会丢。卸载重装才会清掉，所以别先卸载</td></tr>
+</table>
+<p class="small gray">下完想核对文件对不对，SHA-256 是这个：<br><span class="hash">6e6a165d27f18410d6d7bd34c5ddf9a2332f2983cd5794f298da8eb9c2056c2c</span></p>
+
+<h2 id="forum">论坛</h2>
+<p>有问题、想分享位置或者使用心得，去论坛发帖就行，不用注册本站账号。</p>
+<p><a class="dl" href="https://github.com/am114514am-dotcom/chegan-location/discussions" target="_blank" rel="noopener">打开论坛（GitHub Discussions）</a></p>
+<p class="small gray">论坛放在 GitHub 上，点上面链接就打开。发帖需要一个 GitHub 账号，没有的话在那页注册一个就行。</p>
+
+<h2 id="updates">更新日志</h2>
+
+<h3>v1.1.22（当前版，2026 年 12 月 21 日）</h3>
+<ul>
+  <li>最近居住地、附近照片、事件、海拔、路线等查询都接了多个外部接口一起查，查得更快，偏僻地方也尽量查得到。</li>
+  <li>查询时显示「查询中」，查完显示「查询完毕」，不用猜到底查完没有。</li>
+  <li>安装包约 32.0MB，在本站「下载」那一节，点链接就下。装过旧版的直接覆盖安装。</li>
+</ul>
+
+<h3>v1.1.21（2026 年 12 月 21 日）</h3>
+<ul>
+  <li>加了论坛，能发帖分享；软件里能看到在线人数。</li>
+  <li>新配色，语言能选简体、繁体、英文。</li>
+  <li>加了随机位置、中点、坐标复制，地球对面（对拓点）重新做了，防跳动默认打开。</li>
+  <li>安装包约 32.0MB。</li>
+</ul>
+
+<h3>v1.1.18（2026 年 12 月 21 日）</h3>
+<ul>
+  <li>界面去杂润色，排版更干净。</li>
+  <li>事件直接标在地图上；点标点后下面只列最近凶案、最近恶劣事件、最近居住地和照片，其他功能去左上角菜单里找。</li>
+  <li>安装包约 31.9MB，在本站「下载」那一节，点链接就下。装过旧版的直接覆盖安装。</li>
+</ul>
+
+<h3>v1.1.17（2026 年 12 月 21 日）</h3>
+<ul>
+  <li>全球事件地图嵌进软件里直接打开，犯罪、火灾、地震、风暴、停电等事件标在地图上；美国另外加了 Gofy 事件站。加进来的网站都先打开测过，能开才加。</li>
+  <li>Citizen 的网页地图已经关了、会跳企业页，改成一键打开手机里的 Citizen 官方应用，没装跳应用商店装。</li>
+  <li>点地图标点，下面直接显示两个事件网站、最近照片、最近居住地和当地介绍，左上角菜单里也能找到。</li>
+  <li>修了最近居住地和照片出不来的问题：先出离线结果，再在线更新。</li>
+  <li>位置检测接了外网核对；海拔滑杆能拉到 9000 米，手输最高能填 100000 米。</li>
+  <li>能接外部网站的功能都接了外部网站，不再自己编数据。</li>
+  <li>安装包约 31.9MB，在本站「下载」那一节，点链接就下。装过旧版的直接覆盖安装。</li>
+</ul>
+
+<h3>v1.1.15（2026 年 12 月 21 日）</h3>
+<ul>
+  <li>加了位置检测、指南针带海拔、水平仪、对拓点、最近居住地（细到小村，南极科考站、格陵兰也按距离比）。</li>
+  <li>点坐标能看标点附近的地面照片（标了距标点多少米）、当地著名大案介绍、当地时间和时段。</li>
+  <li>加了全球事件地图，地震、海啸、大风等恶劣天气和公开事件标在地图上，中国也在内；美国事件在软件里打开 Citizen 看，不跳转浏览器。</li>
+  <li>安装包约 31.9MB，在本站「下载」那一节，点链接就下。装过旧版的直接覆盖安装。</li>
+</ul>
+
+<h3>v1.1.14（2026 年 12 月 21 日）</h3>
+<ul>
+  <li>软件里把三个官网地址都列全了：主站、备用站、防失联中转站，每个都能打开、能复制，分享出去的文字也带这三个地址。</li>
+  <li>名字只叫「车干位置模拟」，后面的后缀去掉了。</li>
+  <li>汇报反馈在软件里填好点发送就行，不用再自己发邮件。</li>
+  <li>补齐 GPS 位置、附近基站、附近 WiFi、分享软件、举报滥用、常见问题、使用条款、防范措施这些页面。</li>
+  <li>安装包约 33.4MB。</li>
+</ul>
+
+<h3>v1.1.2</h3>
+<p>换成深海军蓝加琥珀橙，图标也重画了。这一版有地图软件里跳回真实位置的问题，后面的版本一直在修这个。</p>
+
+<h3>v1.1.1</h3>
+<p>修权限和前台服务的启动顺序，不再反复弹开发者选项。状态检查页加了耗电、自启动、通知、定位权限的直达按钮。</p>
+
+<h3>v1.1</h3>
+<p>全球卫星/街道地图、真摇杆、十种移动方式、独立海拔模拟、沿道路路线、离线地图、备份恢复、小组件。</p>
+
+<h3>v1.0</h3>
+<p>第一版。位置模拟、路线模拟、摇杆、历史位置、WiFi 记录、应用方案、状态检查，先把骨架搭起来。</p>
+
+<h2 id="faq">常见问题</h2>
+<p class="gray">碰到问题先翻这里，多数是系统设置没放行，不是软件坏了。</p>
+
+<h3>打开地图一两秒就跳回真实位置，怎么办？</h3>
+<p>先确认装的是最新版，再把耗电管理设成「无限制」、自启动和通知都打开，多数跳回是后台被系统杀了。都设置好了还跳，在软件里的汇报反馈说一下你的手机型号、用的哪个地图软件，我照着排查。</p>
+
+<h3>提示「系统不允许后台启动定位服务」？</h3>
+<p>先给定位和通知权限，再去状态检查页点「打开耗电管理」设成无限制，自启动也打开。设置完回软件，重新点开始模拟。</p>
+
+<h3>需要 ROOT 吗？</h3>
+<p>不需要，走的是安卓官方的「模拟位置信息应用」。提醒一句：有些应用会检测模拟定位，那是系统层面的事，这个软件绕不过去，也没打算绕。</p>
+
+<h3>安装包为什么有 32.0MB 左右？</h3>
+<p>里面带了离线地图和地点数据，断网也能搜地点、选位置。不是塞无用文件凑体积，删了就没离线功能了。</p>
+
+<h3>国外地点能用吗？</h3>
+<p>能，全球选点。冰岛、挪威、马来西亚、日本、英国、美国都在测试范围里，搜索支持英文名。</p>
+
+<h3>停止模拟之后，定位怎么恢复？</h3>
+<p>在软件里点停止就行，系统会重新用真实 GPS。刚停的时候地图可能还停在模拟位置几秒钟，等它重新定位，或者把地图软件划掉重开。</p>
+
+<h3>换新版要卸载旧的吗？</h3>
+<p>不用，直接覆盖安装，历史位置、收藏和设置都保留。卸载重装这些就没了。</p>
+
+<h3>收费吗？</h3>
+<p>免费，功能不阉割。想支持一下，软件里有爱发电入口，自愿的。</p>
+
+<h2 id="privacy">隐私说明</h2>
+<p class="gray small">2026 年 12 月 20 日，适用于车干位置模拟公开版。</p>
+<h3>收集什么</h3>
+<p>不用注册账号。历史位置、收藏、路线、应用方案和设置都存在你自己手机本地，不上传。说白了也没有服务器接这些数据。</p>
+<h3>定位权限</h3>
+<p>用来显示你的真实位置，以及在你点开始模拟时注入模拟位置。停止模拟后就不再注入。</p>
+<h3>地图和搜索</h3>
+<p>在线地图和在线搜索要向地图服务方请求数据，请求里带你正在看的地图区域。用离线地图和离线地点库时没有这类请求。</p>
+<h3>捐助</h3>
+<p>捐助走爱发电，付款信息归爱发电处理，这个软件碰不到你的支付信息。</p>
+<h3>删数据</h3>
+<p>软件里能清历史和收藏；卸载应用，本地数据一起删干净。</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>车干位置模拟，个人开发，慢慢修。</p>
+    <p>
+      <a href="#features">功能</a><a href="#guide">使用方法</a><a href="#download">下载</a><a href="#updates">更新日志</a><a href="#faq">常见问题</a><a href="#backup">防失联</a><a href="#forum">论坛</a><a href="#privacy">隐私说明</a>
+    </p>
+    <p>模拟定位请合理合法使用，遵守你所用平台的规则。因违规使用造成的账号或权益损失，由使用者自己承担。</p>
+  </div>
+</footer>
+
+<script>
+  var msg = document.getElementById("msg");
+  document.querySelectorAll("button[data-copy]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var url = btn.getAttribute("data-copy");
+      function done(){ msg.textContent = "已复制 " + url; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, function(){ msg.textContent = url; });
+      } else {
+        var t = document.createElement("textarea");
+        t.value = url; document.body.appendChild(t); t.select();
+        try { document.execCommand("copy"); done(); }
+        catch (e) { msg.textContent = url; }
+        document.body.removeChild(t);
+      }
+    });
+  });
+</script>
+</body>
+</html>
